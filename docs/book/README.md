@@ -2,7 +2,7 @@
 
 What Clover Notebook for the desktop will be, in which order it gets built, and why.
 
-> **State: plan, 26 December 2026.** Nothing here can be installed yet. The pictures are real windows drawn by the Rust toolkit we recommend, but their buttons do nothing, and their code, names, versions and numbers are examples.
+> **State: plan, 26 December 2026.** Nothing here can be installed yet. The pictures are real windows drawn by the Rust toolkit we chose, but their buttons do nothing, and their code, names, versions and numbers are examples.
 
 ## In one minute
 

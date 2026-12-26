@@ -13,7 +13,7 @@ This is the hardest choice to change later, so we compared them and tried one.
 | [Floem](https://crates.io/crates/floem)                                                      | MIT, made for an editor                                                                                                               | No release since November 2024                                                                                                                                                  |
 | [Tauri](https://crates.io/crates/tauri)                                                      | Would reuse most of our web IDE                                                                                                       | A web page in a window. It uses a different browser on each system, and one IDE [left it for that reason](https://dev.to/brendonovich/moving-opencode-desktop-to-electron-4hip) |
 
-**We recommend GPUI.** To limit the risk, only one part of our code may use it directly, and we stay on one tested version until we choose to move.
+**Decided on 26 December 2026: GPUI.** To limit the risk, only one part of our code may use it directly, and we stay on one tested version until we choose to move.
 
 ### What the experiment showed
 

@@ -2,6 +2,8 @@
 
 **Our code is MIT, all of it.** You can use, change and sell what is built from it, and anything you make with the app is yours.
 
+_Decided by Celeste on 26 December 2026: our code MIT, every included part permissive, never GPL._
+
 **Every part inside the app can't be MIT.** No C or C++ IDE could be. The compiler is the clearest case: Clang, LLD, clangd and LLDB use the Apache 2.0 license with an exception made for compilers.
 
 ## What that changes in practice

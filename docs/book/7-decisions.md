@@ -4,7 +4,7 @@
 
 | The idea                                         | What we suggest                                                                                                                              |
 | ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Everything MIT**                               | Our code MIT, everything inside permissive, never GPL. See [chapter 6](6-licenses.md)                                                        |
+| **Everything MIT**                               | Decided: our code MIT, everything inside permissive, never GPL. See [chapter 6](6-licenses.md)                                               |
 | **Very few dependencies**                        | True for our own parts. The window toolkit alone brings hundreds. The other way is years of work for a less stable result                    |
 | **All features of VS Code and CLion**            | All of them that matter for C and C++, by version. The rest through extensions                                                               |
 | **An exception so Windows stops blocking**       | It can't work against Smart App Control. Explain the cause and offer the safe box                                                            |
